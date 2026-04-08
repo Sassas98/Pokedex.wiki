@@ -24,7 +24,8 @@ Nel menu generale l’utente deve poter cercare un Pokémon per nome.
 
 La ricerca per nome deve essere limitata ai soli Pokémon già scoperti.
 
-Se la ricerca non produce risultati, il programma deve comunicarlo in modo esplicito.
+> [!WARNING]
+> Se la ricerca non produce risultati, il programma deve comunicarlo in modo esplicito.
 
 Il programma deve gestire in modo chiaro gli input non validi:
 - Un identificativo esterno all’intervallo 1-155 non deve essere accettato.
