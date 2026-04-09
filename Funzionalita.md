@@ -9,3 +9,5 @@ Tramite il comando help è possibile visualizzare i comandi usabili. Questi poss
 Attualmente è possibile scoprire un Pokémon, vederne i dettagli, navigare tra gli scoperti o elencarli dal menù.
 
 Risulta anche possibile cercare nell'elenco dei Pokémon scoperti anche tramite nome, visualizzando il sotto insieme che contiene una determinata combinazione di lettere. La ricerca è stata resta indifferente all'uso delle maiuscole/minuscole.
+
+[Torna indietro](Home)
