@@ -9,3 +9,5 @@
 - Gestire la ricerca per nome ai soli Pokémon già scoperti e segnalare quando non ci sono risultati
 - Gestire visualizzazione pokémon scoperti 
 - Gestire le eccezioni ricominciando dalla sezione scelta(se entri nella lista dei pokémon con un id sbagliato ti fà rimettere l’ID anziché lanciare un’eccezione che termini il programma)
+
+[Torna indietro](Home)
