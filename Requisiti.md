@@ -30,3 +30,5 @@ La ricerca per nome deve essere limitata ai soli Pokémon già scoperti.
 Il programma deve gestire in modo chiaro gli input non validi:
 - Un identificativo esterno all’intervallo 1-155 non deve essere accettato.
 - Un comando non riconosciuto non deve interrompere il programma, ma deve produrre un messaggio di errore e consentire all’utente di continuare.
+
+[Torna indietro](Home)
